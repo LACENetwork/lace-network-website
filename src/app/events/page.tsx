@@ -88,7 +88,7 @@ const allEvents = [
     soldOut: false,
   },
   {
-    title: "LACE Network x Amazon: Apprenticeship Interview Masterclass",
+    title: "LACE Network: Apprenticeship Interview Masterclass",
     weekday: "Tuesday",
     weekdayShort: "Tue",
     day: "1",
@@ -97,14 +97,13 @@ const allEvents = [
     time: "5:00 – 9:00 PM",
     startISO: "2026-12-01T17:00:00+00:00",
     endISO: "2026-12-01T21:00:00+00:00",
-    location: "Amazon, 1 Principal Place, London",
+    location: "BT Centre, 1 Braham Street, London E1 8EE",
     city: "London",
     format: "In person",
     audience: "Students",
     description:
       "Prepare for apprenticeship interviews with practical advice on what employers look for, how to answer common questions, and how to present yourself with confidence.",
-    ticketHref:
-      "https://www.eventbrite.co.uk/e/lace-x-amazon-apprenticeship-interview-masterclass-tickets-2004949038546?aff=oddtdtcreator&keep_tld=true",
+    ticketHref: "https://www.eventbrite.co.uk/e/2004949038546?aff=oddtdtcreator",
     soldOut: false,
   },
 ];
